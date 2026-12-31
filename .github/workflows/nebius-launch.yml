@@ -1,22 +1,6 @@
 name: Submit Nebius Serverless Batch Job
 
-on:
-  workflow_dispatch:
-    inputs:
-      mode:
-        description: 'Execution Mode'
-        required: true
-        default: 'batch'
-        type: choice
-        options:
-          - batch
-          - endpoint
-      image_tag:
-        description: 'Docker Image Tag to Run'
-        required: true
-        default: 'latest'
-        type: string
-
+on: workflow_dispatch
 env:
   IMAGE_NAME: ghcr.io/${{ github.repository }}
 
